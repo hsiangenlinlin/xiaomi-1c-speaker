@@ -1,0 +1,16 @@
+{
+  "domain": "xiaomi_1c_speaker",
+  "name": "Xiaomi 1C Speaker",
+  "version": "0.1.1",
+  "config_flow": true,
+  "documentation": "https://github.com/hsiangenlinlin/xiaomi-1c-speaker",
+  "issue_tracker": "https://github.com/hsiangenlinlin/xiaomi-1c-speaker/issues",
+  "iot_class": "local_polling",
+  "requirements": [
+    "asyncssh==2.21.1"
+  ],
+  "dependencies": [
+    "media_source"
+  ],
+  "codeowners": []
+}

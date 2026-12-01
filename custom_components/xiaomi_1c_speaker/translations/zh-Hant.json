@@ -1,0 +1,20 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Xiaomi 1C Speaker",
+        "description": "透過區域網路上的 SSH 與 Valetudo 播放音檔。掃地機的原廠提示音優先。",
+        "data": {
+          "host": "掃地機的 IPv4 位址",
+          "key_path": "Home Assistant 上的 SSH 私鑰路徑"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "請確認掃地機位址、SSH 私鑰路徑與檔案權限，並確認韌體和原廠音訊程式符合整合支援的版本。"
+    },
+    "abort": {
+      "already_configured": "這台掃地機已經設定過了。"
+    }
+  }
+}
